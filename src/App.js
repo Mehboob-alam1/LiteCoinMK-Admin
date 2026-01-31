@@ -396,11 +396,11 @@ function App() {
 
   const getTypeColor = (type) => {
     switch (type) {
-      case 'Banner': return '#EF4444';
-      case 'Interstitial': return '#F87171';
-      case 'Rewarded': return '#DC2626';
-      case 'Native': return '#B91C1C';
-      case 'AppOpen': return '#991B1B';
+      case 'Banner': return '#F97316';
+      case 'Interstitial': return '#FDBA74';
+      case 'Rewarded': return '#C2410C';
+      case 'Native': return '#9A3412';
+      case 'AppOpen': return '#7C2D12';
       default: return '#757575';
     }
   };
@@ -413,10 +413,10 @@ function App() {
         flexDirection: 'column',
         alignItems: 'center', 
         justifyContent: 'center',
-        background: 'linear-gradient(135deg, #0B0505 0%, #140B0B 50%, #0B0505 100%)'
+      background: 'linear-gradient(135deg, #120A05 0%, #1B1006 50%, #120A05 100%)'
       }}>
-        <CircularProgress sx={{ color: '#EF4444', mb: 3 }} size={60} />
-        <Typography variant="h6" sx={{ color: '#EF4444', fontWeight: 600 }}>
+        <CircularProgress sx={{ color: '#F97316', mb: 3 }} size={60} />
+        <Typography variant="h6" sx={{ color: '#F97316', fontWeight: 600 }}>
           Initializing Firestore Structure...
         </Typography>
         <Typography variant="body2" sx={{ color: 'rgba(255,255,255,0.6)', mt: 1 }}>
@@ -429,7 +429,7 @@ function App() {
   return (
     <Box sx={{ 
       minHeight: '100vh',
-      background: 'linear-gradient(135deg, #0B0505 0%, #140B0B 50%, #0B0505 100%)',
+      background: 'linear-gradient(135deg, #120A05 0%, #1B1006 50%, #120A05 100%)',
       pb: 4
     }}>
       <Container maxWidth="xl" sx={{ py: 4 }}>
@@ -445,15 +445,15 @@ function App() {
               <Box>
                 <Typography variant="h3" component="h1" sx={{ 
                   fontWeight: 'bold', 
-                  background: 'linear-gradient(135deg, #EF4444 0%, #F87171 100%)',
+                  background: 'linear-gradient(135deg, #F97316 0%, #FDBA74 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   mb: 1
                 }}>
-                  BTC Red
+                  BTC MK
                 </Typography>
                 <Typography variant="h6" sx={{ color: 'rgba(255,255,255,0.7)', fontWeight: 400 }}>
-                  BTC Red Admin Panel - Ad Configuration
+                  BTC MK Admin Panel - Ad Configuration
                 </Typography>
               </Box>
               <Box sx={{ display: 'flex', gap: 2 }}>
@@ -464,11 +464,11 @@ function App() {
                     onClick={handleInitialize}
                     disabled={initializing}
                     sx={{ 
-                      borderColor: 'rgba(239,68,68,0.5)',
-                      color: '#EF4444',
+                      borderColor: 'rgba(249,115,22,0.5)',
+                      color: '#F97316',
                       '&:hover': { 
-                        borderColor: '#EF4444',
-                        bgcolor: 'rgba(239,68,68,0.1)'
+                        borderColor: '#F97316',
+                        bgcolor: 'rgba(249,115,22,0.1)'
                       }
                     }}
                   >
@@ -481,11 +481,11 @@ function App() {
                   onClick={handleRefresh}
                   disabled={loading}
                   sx={{ 
-                    borderColor: 'rgba(239,68,68,0.5)',
-                    color: '#EF4444',
+                    borderColor: 'rgba(249,115,22,0.5)',
+                    color: '#F97316',
                     '&:hover': { 
-                      borderColor: '#EF4444',
-                      bgcolor: 'rgba(239,68,68,0.1)'
+                      borderColor: '#F97316',
+                      bgcolor: 'rgba(249,115,22,0.1)'
                     }
                   }}
                 >
@@ -493,7 +493,7 @@ function App() {
                 </Button>
               </Box>
             </Box>
-            {loading && <LinearProgress sx={{ bgcolor: 'rgba(255,255,255,0.1)', '& .MuiLinearProgress-bar': { bgcolor: '#EF4444' } }} />}
+            {loading && <LinearProgress sx={{ bgcolor: 'rgba(255,255,255,0.1)', '& .MuiLinearProgress-bar': { bgcolor: '#F97316' } }} />}
           </Box>
         </Fade>
 
@@ -502,8 +502,8 @@ function App() {
           <Paper sx={{ 
             p: 4, 
             mb: 4, 
-            background: 'linear-gradient(135deg, rgba(33,12,12,0.95) 0%, rgba(20,8,8,0.95) 100%)',
-            border: '1px solid rgba(239,68,68,0.2)',
+            background: 'linear-gradient(135deg, rgba(41,22,10,0.95) 0%, rgba(26,14,7,0.95) 100%)',
+            border: '1px solid rgba(249,115,22,0.2)',
             borderRadius: 3,
             boxShadow: '0 8px 32px rgba(0,0,0,0.3)',
             backdropFilter: 'blur(10px)'
@@ -531,10 +531,10 @@ function App() {
                     onChange={handleGlobalToggle}
                     sx={{
                       '& .MuiSwitch-switchBase.Mui-checked': {
-                        color: '#EF4444',
+                        color: '#F97316',
                       },
                       '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                        backgroundColor: '#EF4444',
+                        backgroundColor: '#F97316',
                       },
                       '& .MuiSwitch-thumb': {
                         boxShadow: '0 2px 8px rgba(239,68,68,0.4)',
@@ -562,14 +562,14 @@ function App() {
             p: 4, 
             mb: 4, 
             background: 'linear-gradient(135deg, rgba(33,12,12,0.95) 0%, rgba(20,8,8,0.95) 100%)',
-            border: '1px solid rgba(239,68,68,0.2)',
+            border: '1px solid rgba(249,115,22,0.2)',
             borderRadius: 3,
             boxShadow: '0 8px 32px rgba(0,0,0,0.3)',
             backdropFilter: 'blur(10px)'
           }}>
             <Box>
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 2 }}>
-                <LaunchIcon sx={{ color: '#EF4444', fontSize: 28 }} />
+                <LaunchIcon sx={{ color: '#F97316', fontSize: 28 }} />
                 <Typography variant="h5" sx={{ fontWeight: 'bold', color: 'white' }}>
                   Website Redirect Control
                 </Typography>
@@ -606,7 +606,7 @@ function App() {
                         borderColor: 'rgba(255,255,255,0.5)',
                       },
                       '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                        borderColor: '#EF4444',
+                        borderColor: '#F97316',
                       },
                     },
                   }}
@@ -619,10 +619,10 @@ function App() {
                       onChange={handleWebsiteRedirectToggle}
                       sx={{
                         '& .MuiSwitch-switchBase.Mui-checked': {
-                          color: '#EF4444',
+                          color: '#F97316',
                         },
                         '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                          backgroundColor: '#EF4444',
+                          backgroundColor: '#F97316',
                         },
                         '& .MuiSwitch-thumb': {
                           boxShadow: '0 2px 8px rgba(239,68,68,0.4)',
@@ -652,14 +652,14 @@ function App() {
             p: 4, 
             mb: 4, 
             background: 'linear-gradient(135deg, rgba(33,12,12,0.95) 0%, rgba(20,8,8,0.95) 100%)',
-            border: '1px solid rgba(239,68,68,0.2)',
+            border: '1px solid rgba(249,115,22,0.2)',
             borderRadius: 3,
             boxShadow: '0 8px 32px rgba(0,0,0,0.3)',
             backdropFilter: 'blur(10px)'
           }}>
             <Box>
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 2 }}>
-                <FacebookIcon sx={{ color: '#EF4444', fontSize: 28 }} />
+                <FacebookIcon sx={{ color: '#F97316', fontSize: 28 }} />
                 <Typography variant="h5" sx={{ fontWeight: 'bold', color: 'white' }}>
                   Facebook Meta Configuration
                 </Typography>
@@ -697,7 +697,7 @@ function App() {
                           borderColor: 'rgba(255,255,255,0.5)',
                         },
                         '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                          borderColor: '#EF4444',
+                          borderColor: '#F97316',
                         },
                       },
                     }}
@@ -727,7 +727,7 @@ function App() {
                           borderColor: 'rgba(255,255,255,0.5)',
                         },
                         '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                          borderColor: '#EF4444',
+                          borderColor: '#F97316',
                         },
                       },
                     }}
@@ -764,12 +764,12 @@ function App() {
                     flexDirection: 'column',
                     transition: 'all 0.3s ease',
                     boxShadow: slotData.enabled 
-                      ? '0 8px 32px rgba(239,68,68,0.2)' 
+                      ? '0 8px 32px rgba(249,115,22,0.2)' 
                       : '0 4px 16px rgba(0,0,0,0.2)',
                     '&:hover': {
                       transform: 'translateY(-4px)',
                       boxShadow: '0 12px 40px rgba(239,68,68,0.3)',
-                      borderColor: 'rgba(239,68,68,0.5)',
+                      borderColor: 'rgba(249,115,22,0.5)',
                     }
                   }}>
                     <CardContent sx={{ flexGrow: 1, p: 3 }}>
@@ -834,7 +834,7 @@ function App() {
                           fontFamily: 'monospace', 
                           fontSize: '0.7rem',
                           wordBreak: 'break-all',
-                          color: slotData.admob_id ? '#F87171' : 'rgba(255,255,255,0.4)',
+                          color: slotData.admob_id ? '#FDBA74' : 'rgba(255,255,255,0.4)',
                           bgcolor: 'rgba(0,0,0,0.2)',
                           p: 1,
                           borderRadius: 1
@@ -851,12 +851,12 @@ function App() {
                           onClick={() => handleEdit(slot.id)}
                           fullWidth
                           sx={{ 
-                            borderColor: '#EF4444',
-                            color: '#EF4444',
+                            borderColor: '#F97316',
+                            color: '#F97316',
                             fontWeight: 600,
                             '&:hover': { 
-                              borderColor: '#DC2626', 
-                              bgcolor: 'rgba(239,68,68,0.1)',
+                              borderColor: '#C2410C', 
+                              bgcolor: 'rgba(249,115,22,0.1)',
                               transform: 'scale(1.02)'
                             }
                           }}
@@ -895,7 +895,7 @@ function App() {
           fullWidth
           PaperProps={{
             sx: { 
-              bgcolor: '#1B0F0F',
+              bgcolor: '#1A0F07',
               background: 'linear-gradient(135deg, rgba(33,12,12,0.98) 0%, rgba(20,8,8,0.98) 100%)',
               border: '1px solid rgba(239,68,68,0.3)',
               borderRadius: 3
@@ -926,10 +926,10 @@ function App() {
                     onChange={(e) => setFormData({ ...formData, enabled: e.target.checked })}
                     sx={{
                       '& .MuiSwitch-switchBase.Mui-checked': {
-                        color: '#EF4444',
+                        color: '#F97316',
                       },
                       '& .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track': {
-                        backgroundColor: '#EF4444',
+                        backgroundColor: '#F97316',
                       },
                     }}
                   />
@@ -960,7 +960,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#EF4444',
+                      borderColor: '#F97316',
                     },
                   },
                 }}
@@ -984,7 +984,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#EF4444',
+                      borderColor: '#F97316',
                     },
                   },
                 }}
@@ -1007,7 +1007,7 @@ function App() {
                       borderColor: 'rgba(255,255,255,0.5)',
                     },
                     '&.Mui-focused .MuiOutlinedInput-notchedOutline': {
-                      borderColor: '#EF4444',
+                      borderColor: '#F97316',
                     },
                   },
                 }}
@@ -1030,9 +1030,9 @@ function App() {
               startIcon={<SaveIcon />}
               disabled={!editingSlot}
               sx={{ 
-                bgcolor: '#EF4444', 
+                bgcolor: '#F97316', 
                 fontWeight: 600,
-                '&:hover': { bgcolor: '#DC2626' },
+                '&:hover': { bgcolor: '#C2410C' },
                 '&:disabled': { bgcolor: 'rgba(239,68,68,0.3)' }
               }}
             >
