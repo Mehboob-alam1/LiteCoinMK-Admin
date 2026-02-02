@@ -11,7 +11,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #0B0505 0%, #140B0B 50%, #0B0505 100%);
+  background: linear-gradient(135deg, #050B14 0%, #0B1220 50%, #050B14 100%);
   min-height: 100vh;
   color: #ffffff;
   overflow-x: hidden;
@@ -38,13 +38,13 @@ code {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #EF4444 0%, #F87171 100%);
+  background: linear-gradient(135deg, #3B82F6 0%, #93C5FD 100%);
   border-radius: 5px;
   border: 2px solid rgba(21, 24, 33, 0.5);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #DC2626 0%, #F87171 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #93C5FD 100%);
 }
 
 /* Smooth animations */
@@ -54,11 +54,11 @@ code {
 
 /* Custom selection */
 ::selection {
-  background: rgba(239, 68, 68, 0.25);
+  background: rgba(59, 130, 246, 0.25);
   color: white;
 }
 
 ::-moz-selection {
-  background: rgba(239, 68, 68, 0.25);
+  background: rgba(59, 130, 246, 0.25);
   color: white;
 }
